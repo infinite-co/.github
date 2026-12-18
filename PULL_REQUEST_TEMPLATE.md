@@ -1,32 +1,18 @@
 ## Summary
 
-<!-- What does this change accomplish, and why? -->
-
-## Changes
-
-<!-- Principal functional and architectural changes. -->
+<!-- What changed and why. Call out any new scientific claims, assumptions, or dependencies,
+     and the provenance and licensing of any new data. -->
 
 ## Verification
 
-<!-- Exact commands, results, failures, and checks not run. Include independent tests or benchmark results where applicable. -->
-
-## Scientific or mathematical changes
-
-<!-- Equations, assumptions, units, data, parameters, numerical methods, or validation status. N/A if unrelated. -->
-
-## Dependencies and data
-
-<!-- New dependencies, external services, datasets, provenance, and licensing considerations. N/A if unchanged. -->
+<!-- Commands run and their results, including independent tests or benchmarks. State what was not checked. -->
 
 ## Limitations
 
-<!-- Known limitations, deviations, unsupported functionality, and remaining work. -->
+<!-- Known gaps, unverified parts, and remaining work. -->
 
 ## Checklist
 
-- [ ] Relevant requirements and acceptance criteria are addressed.
-- [ ] Applicable tests and checks were run, with results reported accurately.
-- [ ] Documentation is accurate and updated where needed.
-- [ ] Scientific and mathematical claims are appropriately supported, where applicable.
-- [ ] Implemented, verified, empirically validated, and planned capabilities are distinguished, where applicable.
+- [ ] Tests and checks were run, and results are reported accurately.
+- [ ] Scientific and mathematical claims are supported, and verified work is distinguished from planned work.
 - [ ] No credentials, confidential information, protected evaluation data, or unauthorized materials are included.
